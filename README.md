@@ -1,7 +1,7 @@
 # ДЗ №1 (pro): регрессия стоимости автомобилей
 
 **Ссылки:**
-- приложение в Streamlit Community Cloud: `<вставить ссылку>`
+- приложение в Streamlit Community Cloud: `[<streamlit_app>](https://hm1mlai-s9ot8mtzhbqdtb3cluma3t.streamlit.app/)`
 
 ## Файлы
 
